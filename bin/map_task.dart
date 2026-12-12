@@ -40,4 +40,7 @@ void main(){
 };
 
 // solve here
+// employeeName works for dep: departmentName for: workingYears
+// Ahmed works for dep: dep-A for: 3
+
 }
