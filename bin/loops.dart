@@ -7,8 +7,17 @@ Sum of first N natural numbers
 Count even and odd numbers
 
 Rectangle of stars using nested loops
+******
+******
+******
+******
 
 Right-angled triangle pattern
+*
+**
+***
+****
+
 */
 void main() {
 
