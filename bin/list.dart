@@ -19,5 +19,9 @@ void main() {
   for(int i=0; i<l.length; i++) {
     l[i] = l[i] * 2;
   }
-  print(l);
+
+  print("///////////");
+  print(l.first);
+  print(l.last);
+  print(l[l.length-1]);
 }
